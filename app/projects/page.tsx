@@ -43,7 +43,7 @@ const featuredProjects: FeaturedProject[] = [
     description:
       "An end-to-end booking platform built with the MERN stack featuring secure JWT authentication, Stripe payment processing, real-time availability scheduling, and an interactive administrative analytics dashboard.",
     image: "/projects/bookongo.png",
-    url: "https://bookongo.dev",
+    url: "https://github.com/satyakiabhijit/bookongo",
     github: "https://github.com/satyakiabhijit/bookongo",
     technologies: ["React", "Node.js", "Express.js", "MongoDB", "Stripe", "JWT"],
   },

@@ -71,7 +71,7 @@ export function ResearchBento() {
           <div className="col-1 row-start-2 text-balance">
             <h2 className="mb-2 font-medium">Research</h2>
             <p className="text-text-secondary">
-              Talks, podcasts, tutorials and more
+              Published papers and research in progress
             </p>
           </div>
         </div>
