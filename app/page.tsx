@@ -12,6 +12,11 @@ import { AboutMeBento } from "./components/AboutMeBento";
 import { AnimatedMobilePhotos } from "./components/AnimatedMobilePhotos";
 import { GridWrapper } from "./components/GridWrapper";
 import { ProjectMiniCard } from "./components/ProjectMiniCard";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Abhijit Satyaki | Full-Stack Developer & Researcher",
+};
 
 
 const homeFeaturedProjects = [
@@ -41,7 +46,7 @@ const homeFeaturedProjects = [
     summary:
       "Complete booking platform with JWT authentication, Stripe payments, real-time availability, and admin dashboard.",
     image: "/projects/bookongo.png",
-    link: "https://bookongo.dev",
+    link: "https://github.com/satyakiabhijit/bookongo",
     github: "https://github.com/satyakiabhijit/bookongo",
     technologies: ["React", "Node.js", "Express", "MongoDB", "Stripe"],
   },

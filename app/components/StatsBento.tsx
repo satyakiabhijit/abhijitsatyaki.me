@@ -235,17 +235,17 @@ export function StatsBento() {
         <div className="relative z-20 mt-2.5">
           <div className="flex items-baseline gap-2">
             <span className="text-3xl font-bold tracking-tight text-text-primary md:text-4xl">
-              300+
+              450+
             </span>
             <span className="text-xs font-medium text-text-secondary">
               GitHub contributions
             </span>
           </div>
           <div className="mt-1 flex items-center gap-2 text-[11px] text-text-tertiary">
-            <span className="font-medium text-text-secondary">22 Repositories</span>
+            <span className="font-medium text-text-secondary">24 Repositories</span>
             <span>•</span>
             <span className="font-medium text-emerald-600 dark:text-emerald-400">
-              ▲ +18% velocity
+              Open-source builder
             </span>
           </div>
         </div>

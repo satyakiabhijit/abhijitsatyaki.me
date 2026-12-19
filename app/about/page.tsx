@@ -90,7 +90,7 @@ export default function AboutPage() {
                   What makes my path unique is the intersection of software development and academic research. I&apos;ve had the privilege of interning at Haldia Institute of Technology twice - once on IoMT data optimization (published in IEEE, presented at IIT Rourkela) and once on cybersecurity frameworks for IoMT.
                 </p>
                 <p className="mb-6 text-base leading-8 text-text-secondary">
-                  With 3+ peer-reviewed publications (IEEE + SCOPUS-indexed) and ongoing research in antenna design and explainable ML, I bring a research mindset to every product I build. Rigor, curiosity, and shipping - that&apos;s my combination.
+                  With 2 published peer-reviewed publications (IEEE + SCOPUS-indexed), 3 more under review, and ongoing research in antenna design and explainable ML, I bring a research mindset to every product I build. Rigor, curiosity, and shipping - that&apos;s my combination.
                 </p>
               </div>
               <div className="hidden lg:block">
@@ -122,7 +122,7 @@ export default function AboutPage() {
                   Building Real Things
                 </h2>
                 <p className="mb-6 text-base leading-8 text-text-secondary">
-                  I believe in shipping. With 15+ deployed projects and 5 internships under my belt, I&apos;ve built everything from Kairo (a cross-browser AI context extension) to Resumelyze (an AI-powered ATS resume analyzer) to BookOnGo (a full-stack booking platform).
+                  I believe in shipping. With 9 projects showcased here and 5 internships under my belt, I&apos;ve built everything from Kairo (a cross-browser AI context extension) to Resumelyze (an AI-powered ATS resume analyzer) to BookOnGo (a full-stack booking platform).
                 </p>
                 <p className="mb-6 text-base leading-8 text-text-secondary">
                   Completed my B.Tech in Information Technology at Jalpaiguri Government Engineering College and co-founded EduLinkUp - an ed-tech platform connecting students with opportunities.

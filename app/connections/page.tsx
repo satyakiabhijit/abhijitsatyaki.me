@@ -113,7 +113,7 @@ const connections: Connection[] = [
   {
     name: "Aniket Sinha",
     role: "Dev Educator",
-    profile_picture: "https://github.com/AniketSinha24.png",
+    profile_picture: "https://github.com/identicons/AniketSinha24.png",
     socialLink: "https://x.com/AniketSinha_",
     isConnected: false,
   },

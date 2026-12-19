@@ -37,11 +37,7 @@ export function CalendarBento() {
     0,
   ).getDate();
 
-  const bookingLink = `https://cal.com/abhijit-satyaki-a120j2/30min?month=${currentYear}-${(
-    currentDate.getMonth() + 1
-  )
-    .toString()
-    .padStart(2, "0")}`;
+  const bookingLink = "https://cal.com/abhijit-satyaki-a120j2/30min";
 
   const renderCalendarDays = () => {
     let days: React.ReactNode[] = [

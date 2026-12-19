@@ -38,7 +38,7 @@ export default function ContactPage() {
 
         <ContactForm
           title="Send a Direct Message"
-          description="Fill out the form below. Messages are secured against DDoS and spam, stored reliably, and delivered directly to my inbox."
+          description="Fill out the form below and your message will be delivered directly to my inbox."
           buttonText="Send Message"
         />
       </div>

@@ -24,7 +24,7 @@ export function StatsPageHeader() {
         <GridWrapper>
           <p className="mx-auto mt-4 max-w-xl text-center leading-8 text-text-secondary">
             Numbers, metrics, and fun facts about this little corner of the
-            internet. Updated in real-time.
+            internet. Updated periodically.
           </p>
         </GridWrapper>
       </section>
@@ -62,7 +62,7 @@ export function StatsPageHeader() {
           className="mx-auto mt-4 max-w-xl text-center leading-8 text-text-secondary"
         >
           Numbers, metrics, and fun facts about this little corner of the
-          internet. Updated in real-time.
+          internet. Updated periodically.
         </motion.p>
       </GridWrapper>
     </section>

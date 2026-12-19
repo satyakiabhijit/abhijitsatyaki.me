@@ -31,7 +31,7 @@ const footerSections: FooterSection[] = [
       { href: "/speaking", label: "Research" },
       {
         href: "https://github.com/satyakiabhijit",
-        label: "Products",
+        label: "GitHub",
         isExternal: true,
       },
       { href: "/community-wall", label: "Community Wall" },
